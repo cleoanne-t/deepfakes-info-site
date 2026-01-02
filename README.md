@@ -3,7 +3,7 @@
 An educational website that explains what deepfakes are, their real-world impacts, and how to identify them. This project was developed as a term project to demonstrate core web development fundamentals, research skills, and user-centered design.
 
 ## Project Overview
-The goal of this project was to create an informative, well-structured website that covers a relevant technology related issue. The site presents researched content with citations, visual media, and interactive elements to enhance user understanding and engagement.
+The goal of this project was to create an informative website that covers a relevant technology related issue concerning copyright or surveillance/privacy. The site presents researched content with citations, visual media, and interactive elements to enhance user understanding and engagement.
 
 ## Technologies Used
 - HTML
