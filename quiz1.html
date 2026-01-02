@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+<title>Deepfakes</title>
+<link rel="icon" href="favicon.png" type="image/x-icon">
+<meta charset="utf-8">
+<link href="deepfakes.css" rel="stylesheet">
+<style>
+#content{height: 1000px;
+}
+
+</style>
+</head>
+
+<body>
+	<div id= "wrapper">
+	<header>
+		<img src="heading.png" width="450" height="120" alt="Deepfakes">
+	</header>
+	<div id="content">
+	<nav>
+		<ul>
+		<li><a href="index.html" target="_blank">Home</a></li>
+		<li><a href="about.html" target="_blank">About</a></li>
+		<li><a href="impact.html" target="_blank">Real Life Impacts</a></li>
+		<li id="active"><a href="detect.html" target="_blank">Detecting Deepfakes</a></li>
+		</ul>
+	</nav>
+	<main>
+	<h2>Guess If the Following Media is Real or Fake!</h2>
+	<iframe width="750" height="480" src="https://www.youtube.com/embed/yVEhrIMc-ps" title="President Joe Biden&#39;s Magical Pistachio Story (Deepfake AI)" 
+	frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+	allowfullscreen>
+	</iframe>
+	<br>
+	<br>
+
+	<input type="image" src="real.png" alt="Real" onclick="setFalse()" width="150" height="90">
+    <input type="image" src="fake.png" alt="Fake" onclick="setTrue()" width="150" height="90">
+	
+	<h3><a href="quiz2.html">Next Question!</a></h3>
+	
+	</main>
+	</div>
+	<footer>
+		<a href="citations.html" target="_blank">CITATIONS</a> &nbsp;
+		<a href="sitemap.html" target="_blank">SITEMAP</a>
+	</footer>
+	</div>
+	  <script>
+    function setTrue() {
+      document.body.style.backgroundColor = "green"; 
+      alert("Correct! This is a deepfake.");
+    }
+
+    function setFalse() {
+      document.body.style.backgroundColor = "red"; 
+      alert("Incorrect! This is NOT deepfake.");
+    }
+  </script>
+</body>
+</html>
